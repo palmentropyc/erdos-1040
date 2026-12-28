@@ -1,0 +1,8 @@
+(A) Lemma 4: largest (left side - right side)/m = -5.92 < 0
+(B) a = 2.5: min |p'| >= exp(k g); -log(sum of leading terms)/sqrt n for n = 25, 100, 400, 900: 1.101 1.246 1.317 1.340  limit 2g = 1.386
+(B) a = 4.0: min |p'| >= exp(k g); -log(sum of leading terms)/sqrt n for n = 25, 100, 400, 900: 1.936 2.285 2.460 2.518  limit 2g = 2.634
+(B) control: with Chebyshev points (2) fails: -5.24 < 13.86
+(C) Lemma 6: 15 configurations at the smallest admissible n
+(D) n = 4..40: gain of the sum times 288 N^4 >= 9.96; weights, G, gaps, critical values as stated; n = 3: G = 0
+(D) n = 4, K = [-20,20]: area for the Fekete polynomial / pi = 7.3242188e-8, inner point moved: 7.3187932e-8, zeros +-20, +-10: 6.9444444e-8
+check OK
